@@ -30,8 +30,8 @@
             "Condition": {
                 "StringEquals": {
                     "aws:RequestTag/Name": "Mayuri",
-                    "aws:RequestTag/emailID": "mayuribagal932@gmail.com",
-                    "aws:RequestTag/phoneNo": "8668793593",
+                    "aws:RequestTag/emailID": "your-email@gmail.com",
+                    "aws:RequestTag/phoneNo": "9867876543",
                     "aws:RequestTag/Place": "Pune"
                 }
             }
@@ -48,8 +48,8 @@
                 "StringEquals": {
                     "ec2:CreateAction": "RunInstances",
                     "aws:RequestTag/Name": "Mayuri",
-                    "aws:RequestTag/emailID": "mayuribagal932@gmail.com",
-                    "aws:RequestTag/phoneNo": "8668793593",
+                    "aws:RequestTag/emailID": "your-email2@gmail.com",
+                    "aws:RequestTag/phoneNo": "9867876543",
                     "aws:RequestTag/Place": "Pune"
                 }
             }
